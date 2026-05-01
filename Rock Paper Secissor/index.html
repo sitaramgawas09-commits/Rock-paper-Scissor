@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jav.js" defer></script>
+</head>
+<body>
+    <h1>ROCK PAPER SCISSOR</h1>
+
+    <div class="container">
+        <button onclick="PlayGame('Rock')">👊</button>
+        <button onclick="PlayGame('Paper')">✋</button>
+        <button onclick="PlayGame('Scissor')">✂️</button>
+    </div>
+
+  <div id="PlayerDisplay">Player : </div>
+  <div id="ComputerDisplay">Computer :</div>
+  <div id="ResultDisplay"></div>
+    <br><br><br>
+
+    <div class="PlayerScore">PlayerScore :
+        <span id="PlayerScore"></span>
+    </div>
+
+    <div class="ComputerScore">ComputerScore :
+        <span id="ComputerScore"></span>
+    </div>
+    
+
+    <style>
+        body{
+            min-height: 100vh;
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: 800;
+        }
+
+        .PlayerScore{
+            font-size: 2rem;
+             text-align: center;
+        }
+    
+         .ComputerScore{
+           text-align: center;
+           font-size: 2rem;
+         }
+        #PlayerScore{
+            color: green;
+        }
+
+
+        #ComputerScore{
+            color: red;
+        }
+        h1{
+            font-size: 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    .container{
+       
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 22px;
+    }
+
+    .container button{
+        font-size: 5rem;
+        border: none;
+        align-items: center;
+        text-align: center;
+        border-radius: 20px;
+        box-shadow: 3px 3px 3px rgb(255, 255, 255),
+                    -3px -3px 3px black,
+                     inset -3px -3px 8px black,
+                      inset 3px 3px  8px rgb(255, 255, 255);
+                      transition: 0.3s ease;
+    }
+
+    button:hover{
+        background-color: rgb(162, 212, 255);
+    }
+
+    #PlayerDisplay,#ComputerDisplay,#ResultDisplay{
+        text-align: center;
+        font-size: 2.5rem;
+    }
+
+    
+    </style>
+</body>
+</html>
